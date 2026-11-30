@@ -54,6 +54,8 @@ android {
 dependencies {
     implementation(project(":core:security"))
     implementation(project(":core:shizuku"))
+    // The app manifest declares ShizukuProvider; expose its class to app lint.
+    implementation(libs.shizuku.provider)
     implementation(project(":core:bluetooth"))
     implementation(project(":feature:termux"))
 
