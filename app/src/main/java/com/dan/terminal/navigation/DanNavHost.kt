@@ -19,7 +19,10 @@ import com.dan.terminal.feature.termux.TermuxScreen
 import com.dan.terminal.ui.HomeScreen
 
 @Composable
-fun DanNavHost() {
+fun DanNavHost(
+    midnightCircuit: Boolean,
+    onMidnightCircuitChange: (Boolean) -> Unit
+) {
     val navController = rememberNavController()
     val container = LocalAppContainer.current
     val activeRequirement by container.accessCoordinator
@@ -43,7 +46,9 @@ fun DanNavHost() {
             HomeScreen(
                 onBluetooth = { navController.navigate("bluetooth") },
                 onShizuku = { navController.navigate("shizuku") },
-                onTermux = { navController.navigate("termux") }
+                onTermux = { navController.navigate("termux") },
+                midnightCircuit = midnightCircuit,
+                onMidnightCircuitChange = onMidnightCircuitChange
             )
         }
         composable("bluetooth") {
