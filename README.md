@@ -37,3 +37,10 @@ Once the wrapper and Android SDK API 36 are available:
 Termux RUN_COMMAND source construction uses an executable path and a separate
 argument array. Delivery still requires a real device test, including
 RUN_COMMAND permission, allow-external-apps, and HyperOS background behavior.
+
+
+## Priority 1 — unified Cold Circuit security platform
+
+**Priority 1: paid, authorised penetration testing and security assessment delivery.** DAN-OS, Cold Circuit, PocketScope and Net Intel will be consolidated into one integrated operator system, with a shared evidence and reporting workflow, not duplicate scanners, AI routers, databases or separate competing products. Cold Circuit owns the customer engagement; DAN-OS owns orchestration and engineering; PocketScope owns assessment evidence; Net Intel owns network/asset observations. Integration is review- and acceptance-gated, not an assertion that the repositories have already been merged. Preserve independent authorisation boundaries, customer data isolation, and explicit approvals. Defer unrelated features until the first engagement delivery gates pass.
+
+DAN Terminal is the mobile operator interface to the consolidated DAN-OS / Cold Circuit / PocketScope / Net Intel system. Reuse working Termux/SSH and existing DiagnosticReport handoff; native terminal development must not block paid engagement delivery. No new scanner or model router in this repository.
